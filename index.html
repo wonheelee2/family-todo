@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏠 가족 오늘의 할 일</title>
+
+    <!-- CSS 연결 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏠 가족 오늘의 할 일</h1>
+
+    <div class="date" id="todayDate"></div>
+
+    <!-- 입력 -->
+    <div class="input-box">
+
+        <input
+            type="text"
+            id="todoInput"
+            placeholder="오늘의 할 일을 입력하세요">
+
+        <select id="owner">
+            <option value="아빠">👨 아빠</option>
+            <option value="엄마">👩 엄마</option>
+            <option value="첫째">👧 첫째</option>
+            <option value="둘째">👦 둘째</option>
+        </select>
+
+        <label class="star-check">
+            <input type="checkbox" id="important">
+            ⭐ 중요
+        </label>
+
+        <button id="addBtn">➕ 추가</button>
+
+    </div>
+
+    <!-- 검색 -->
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 할 일 검색">
+
+    </div>
+
+    <!-- 통계 -->
+    <div class="summary">
+
+        <div>📋 전체 : <span id="totalCount">0</span></div>
+
+        <div>✅ 완료 : <span id="doneCount">0</span></div>
+
+        <div>📌 남은 일 : <span id="remainCount">0</span></div>
+
+    </div>
+
+    <!-- 진행률 -->
+    <div class="progress">
+
+        <div class="progress-bar">
+
+            <div id="progressFill"></div>
+
+        </div>
+
+        <div id="progressText">0%</div>
+
+    </div>
+
+    <!-- 목록 -->
+    <ul id="todoList"></ul>
+
+</div>
+
+<!-- JavaScript 연결 -->
+<script src="script.js"></script>
+
+</body>
+</html>
